@@ -4,3 +4,4 @@ node_modules/
 .env*
 .vercel/
 responsive-audit/
+assets/images/real/
